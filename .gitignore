@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.gltest-artifacts/
+.venv/
+.env
+# Live-test accounts and run state (private keys!) must never be committed.
+.live/
+reports/*.json
+# Seal files from scripts/stemma_cli.py contain the salt and the unrevealed text.
+.stemma-seal-*.json
