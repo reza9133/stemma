@@ -151,3 +151,16 @@ docs/DEPLOYMENT.md           step by step Studionet deployment
 ## Limits worth knowing before you rely on it
 
 Stemma certifies nothing about truth, legal ownership or identity: it records what a bounded validator assessment found about registered texts. Retrieval is a lexical *recall aid* (posting lists hold at most 24 works, so late look-alikes of a very popular vocabulary can be missed); paraphrase evades it by design and is the job of tier 2. A challenged author who serves inconsistent bytes can stall, but not win, a challenge. Tips already paid to a work later found to be a copy are not clawed back. See `docs/THREAT_MODEL.md` for the full list.
+
+## Web frontend
+
+React + Vite app in `frontend/`, connected to the Studionet contract
+[`0x92061ceAc0D9FC0c55E66Eec0BcDa9f909E01150`](https://explorer-studio.genlayer.com/address/0x92061ceAc0D9FC0c55E66Eec0BcDa9f909E01150).
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Cloudflare Pages: root directory `frontend`, build command `npm run build`, output directory `dist`.
